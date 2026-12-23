@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Pişti</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#4a0d24"><meta name="apple-mobile-web-app-capable" content="yes">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#4a0d24;--felt:#8f1d3f;--deep:#2f0716;--ink:#fff4ea;--soft:#f0c3c8;--teal:#1fc0b8;--card:#fffaf2;--red:#d3163b;--black:#241318;--w:clamp(62px,min(20vw,13.5vh),104px)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Rubik,system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+h1,h2,.big{font-family:"Lilita One",Rubik,sans-serif;font-weight:400;line-height:1.05;margin:0}
+p{margin:0}
+button{font:500 16px/1.2 Rubik,system-ui,sans-serif;color:var(--ink);background:#ffffff1f;border:0;border-radius:14px;min-height:46px;padding:10px 16px;cursor:pointer}
+button.go{background:var(--teal);color:#052b2a;font-weight:700;font-size:18px;min-height:54px}
+button:disabled{opacity:.45}
+button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+input{font:16px Rubik,system-ui,sans-serif;width:100%;min-height:50px;border-radius:14px;border:2px solid #ffffff40;background:var(--deep);color:var(--ink);padding:10px 14px}
+input::placeholder{color:#d9a3ad}
+[hidden]{display:none!important}
+.row{display:flex;gap:10px;align-items:center}.wrap{flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#home{height:100%;overflow-y:auto}
+.fr{background:var(--felt);border-radius:16px;padding:10px 12px}.fr>div{flex:1}.fr b{display:block;overflow-wrap:anywhere}.fr small{color:var(--soft);font-size:14px}.row>button{flex:none}
+.code{font-size:38px;letter-spacing:.08em;color:var(--teal)}.err{color:#ffb3c0;font-weight:500}
+#home>.in{max-width:520px;margin:auto;padding:0 18px 32px;display:grid;gap:16px}
+#home svg.art{display:block;width:calc(100% + 36px);margin:0 -18px;height:auto}
+#home h1{font-size:46px}
+#home label{display:grid;gap:6px;font-weight:500}
+.lead{color:var(--soft)}
+.seats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seat{background:var(--felt);border-radius:18px;padding:14px;text-align:center}
+.seat b{display:block;overflow-wrap:anywhere}
+.seat small{color:var(--soft);font-size:14px}
+.seat svg{width:46px;height:62px}
+.chip{min-height:44px;padding:8px 14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--deep);font-weight:700}
+.note{background:var(--deep);border-radius:14px;padding:12px 14px;font-size:15px}
+</style>
+<main id="home">
+<div class="in">
+<svg class="art" viewBox="0 0 400 230" role="img" aria-label="Pişti kartları ve iki bardak çay">
+<defs><linearGradient id="tea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2541b"/><stop offset="1" stop-color="#a81f12"/></linearGradient>
+<g id="glass"><ellipse cx="30" cy="98" rx="36" ry="9" fill="#2f0716"/><ellipse cx="30" cy="94" rx="35" ry="8.500" fill="#fff4ea"/><ellipse cx="30" cy="92.500" rx="22" ry="4.500" fill="#1fc0b8"/><path d="M10 8C10 34 20 38 20 52C20 66 9 70 13 90Q30 97 47 90C51 70 40 66 40 52C40 38 50 34 50 8Z" fill="#ffffff45"/><path d="M11.500 20C13 36 21 40 21.500 52C21.500 66 12 71 15.500 88Q30 93 44.500 88C48 71 38.500 66 38.500 52C39 40 47 36 48.500 20Z" fill="url(#tea)"/><ellipse cx="30" cy="20" rx="18.500" ry="3.500" fill="#f58a4a"/><path d="M16 26C18 38 24 42 25 52" stroke="#fff" stroke-width="2.500" fill="none" opacity=".6"/><ellipse cx="30" cy="8" rx="20" ry="4" fill="none" stroke="#fff" stroke-width="2"/></g></defs>
+<ellipse cx="200" cy="205" rx="260" ry="125" fill="#2f0716"/><ellipse cx="200" cy="196" rx="260" ry="125" fill="#8f1d3f"/><ellipse cx="200" cy="196" rx="236" ry="110" fill="none" stroke="#1fc0b8" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<g font-family="Lilita One,Rubik,sans-serif" font-size="30">
+<g transform="rotate(-17 160 210)"><rect x="112" y="62" width="88" height="126" rx="10" fill="#2f0716" opacity=".4"/><rect x="108" y="56" width="88" height="126" rx="10" fill="#fffaf2"/><text x="117" y="86" fill="#d3163b">10</text><path d="M152 92l26 34-26 34-26-34z" fill="#d3163b"/></g>
+<g transform="rotate(4 200 210)"><rect x="162" y="46" width="88" height="126" rx="10" fill="#2f0716" opacity=".4"/><rect x="158" y="40" width="88" height="126" rx="10" fill="#fffaf2"/><text x="168" y="70" fill="#241318">J</text><g fill="#241318"><circle cx="202" cy="92" r="14"/><circle cx="188" cy="112" r="14"/><circle cx="216" cy="112" r="14"/><path d="M202 100l12 40h-24z"/></g></g>
+<g transform="rotate(24 240 210)"><rect x="212" y="58" width="88" height="126" rx="10" fill="#2f0716" opacity=".4"/><rect x="208" y="52" width="88" height="126" rx="10" fill="#fffaf2"/><text x="218" y="82" fill="#d3163b">J</text><path d="M252 156C214 126 226 98 240 98Q250 98 252 110Q254 98 264 98C278 98 290 126 252 156z" fill="#d3163b"/></g></g>
+<use href="#glass" x="26" y="112"/><use href="#glass" x="314" y="112"/>
+</svg>
+<h1>Pişti</h1>
+<div id="hbody" style="display:grid;gap:16px"></div>
+</div></main>
+
+<style>
+#table{height:100%;display:flex;flex-direction:column;max-width:760px;margin:auto;padding:max(8px,env(safe-area-inset-top)) 12px max(10px,env(safe-area-inset-bottom))}
+.bar{display:flex;align-items:center;gap:10px;min-height:52px}
+.bar svg{width:30px;height:42px;flex:none}
+.bar .nm{flex:1}.bar .nm b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .nm small{font-size:14px;color:var(--soft)}
+.bar .big{font-size:34px}
+.on .nm b::after{content:"";display:inline-block;width:10px;height:10px;border-radius:9px;background:var(--teal);margin-left:8px}
+#opp{display:flex;justify-content:center;height:calc(var(--w)*.62);overflow:hidden;flex:none}
+#opp .card{--w:clamp(44px,13vw,66px);margin:0 -6px;transform:translateY(-30%)}
+#felt{flex:1;min-height:0;position:relative;background:var(--felt);border-radius:46px;margin:6px 0;box-shadow:inset 0 0 0 6px #7a1634,inset 0 0 0 8px #1fc0b866;display:grid;place-items:center}
+#pile{position:relative;width:var(--w);height:calc(var(--w)*1.44)}
+#pile .card{position:absolute;inset:0;transform:translate(var(--x),var(--y)) rotate(var(--r))}
+#pile .new0{animation:drop .32s ease-out}#pile .new1{animation:drop1 .32s ease-out}
+@keyframes drop{from{transform:translateY(36vh) scale(1.15);opacity:.5}}
+@keyframes drop1{from{transform:translateY(-34vh) scale(.8);opacity:.5}}
+#pile.s0,#pile.s1{transition:transform .38s ease-in,opacity .38s ease-in;opacity:0;transform:translateY(38vh) scale(.6)}
+#pile.s1{transform:translateY(-38vh) scale(.6)}
+#cnt{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:15px;color:var(--soft)}
+#stake{position:absolute;top:14px;left:24px;right:24px;text-align:center;font-size:14px;color:var(--soft);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#deck{position:absolute;left:18px;top:50%;transform:translateY(-50%);text-align:center;font-size:14px}
+#deck .card{--w:44px;margin-bottom:4px;box-shadow:2px 2px 0 #fff4ea,4px 4px 0 #2f0716}
+.card{width:var(--w);height:calc(var(--w)*1.44);border-radius:calc(var(--w)*.11);background:var(--card);color:var(--black);position:relative;flex:none;box-shadow:0 2px 5px #2f071690;font-family:"Lilita One",Rubik,sans-serif;padding:0;border:0;display:block;user-select:none;-webkit-user-select:none}
+.card.r{color:var(--red)}
+.card i{position:absolute;font-style:normal;left:8%;top:4%;font-size:calc(var(--w)*.34);line-height:.95;text-align:center}
+.card i s{display:block;text-decoration:none;font-size:.8em}
+.card em{position:absolute;font-style:normal;right:9%;bottom:3%;font-size:calc(var(--w)*.66);line-height:1}
+.card.back{background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Cpath d='M11 1l3 7 7 3-7 3-3 7-3-7-7-3 7-3z' fill='%23fffaf2'/%3E%3Ccircle cx='11' cy='11' r='2.500' fill='%23d3163b'/%3E%3C/svg%3E") center/22px;border:4px solid var(--card)}
+#hand{display:flex;justify-content:center;gap:8px;min-height:calc(var(--w)*1.44 + 12px);padding-top:8px;flex:none}
+#hand button.card{transition:transform .12s}
+#hand button.card:active{transform:translateY(-12px)}
+#hand button.card:disabled{opacity:1;filter:brightness(.72)}
+#hand.bl button.card{outline:3px dashed var(--teal);outline-offset:3px}
+#say{text-align:center;font-weight:500;min-height:26px;margin:4px 0}
+#acts{display:flex;gap:8px;min-height:48px;margin-top:8px}
+#acts button{flex:1;padding:8px}
+#acts button[aria-pressed=true]{background:var(--teal);color:#052b2a}
+#boom{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;z-index:5}
+#boom div{position:relative;display:grid;place-items:center;text-align:center;width:min(92vw,400px);aspect-ratio:1;animation:pop .35s cubic-bezier(.2,1.6,.5,1)}
+#boom svg{position:absolute;inset:0;width:100%;height:100%}
+#boom span{position:relative;color:var(--deep);font-size:clamp(38px,13vw,58px);transform:rotate(-7deg)}
+#boom small{display:block;font:700 18px/1.2 Rubik,sans-serif;margin-top:4px}
+@keyframes pop{from{transform:scale(.2)}}
+#bub{position:fixed;left:50%;top:22%;translate:-50% 0;background:var(--ink);color:var(--deep);font-weight:700;font-size:20px;border-radius:20px;padding:12px 20px;z-index:6;max-width:86vw;text-align:center;animation:pop .25s ease-out}
+#sheet{position:fixed;inset:0;background:#2f0716cc;display:grid;place-items:end center;z-index:7}
+#sheet>div{background:var(--bg);width:100%;max-width:560px;max-height:92%;overflow:auto;border-radius:26px 26px 0 0;padding:22px 18px max(22px,env(safe-area-inset-bottom));display:grid;gap:14px}
+#sheet h2{font-size:32px}
+#sheet table{width:100%;border-collapse:collapse}#sheet td,#sheet th{padding:7px 4px;text-align:right;border-top:1px solid #ffffff26}#sheet td:first-child,#sheet th:first-child{text-align:left}#sheet th{border:0;overflow-wrap:anywhere}
+#sheet tr.t td{font-weight:700;font-size:20px;color:var(--teal)}
+#sheet ul{margin:0;padding-left:20px;display:grid;gap:7px}
+</style>
+<main id="table" hidden>
+<div class="bar" id="b1"></div>
+<div id="opp"></div>
+<div id="felt"><div id="stake"></div><div id="deck"></div><div id="pile"></div><div id="cnt"></div></div>
+<p id="say" aria-live="polite"></p>
+<div class="bar" id="b0"></div>
+<div id="hand"></div>
+<div id="acts"></div>
+</main>
+<div id="boom" hidden></div><div id="bub" hidden></div><div id="sheet" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js"></script>
+<script src="kurallar.js"></script>
+<script src="oyun.js"></script>
+</body></html>
